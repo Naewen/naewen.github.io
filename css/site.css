@@ -101,8 +101,7 @@ figure { margin: 0; } figcaption { margin-top: .75rem; line-height: 1.35; }
 .aviso { background: var(--vinho); color: var(--papel); }
 .cadastro { max-width: 40rem; margin-top: 2rem; } .cadastro .botao { margin-top: 1.25rem; }
 .fechado { font-size: 1.3125rem; }
-.quadro { display: block; width: 100%; height: 46rem; margin: 1.25rem 0 1rem; border: 0; background: var(--papel); transition: height .3s; }
-.quadro.respondido { height: 20rem; }
+.quadro { display: block; width: 100%; height: 46rem; margin: 1.25rem 0 1rem; border: 0; background: var(--papel); scroll-margin-top: 1rem; }
 .aviso .botao { background: var(--papel); color: var(--tinta); font-size: 1.75rem; min-height: 3.75rem; }
 .aviso .botao:hover { background: var(--areia); }
 .aviso .botao:focus-visible { outline-color: var(--tinta); }

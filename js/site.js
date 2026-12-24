@@ -53,8 +53,8 @@ if (cadastro && abrir) {
     const quadro = document.createElement("iframe"), fora = document.createElement("p"), link = document.createElement("a");
     quadro.className = "quadro"; quadro.title = "Formulário do Google: avise-me quando o Rastro lançar";
     quadro.src = abrir.href + "?embedded=true";
-    let cargas = 0;   // a segunda carga é a página de resposta do Google, bem mais curta
-    quadro.addEventListener("load", () => { if (++cargas === 2) { quadro.classList.add("respondido"); quadro.scrollIntoView({ block: "center" }); } });
+    let cargas = 0;   // da segunda carga em diante (resposta enviada), o texto do Google fica no topo do quadro
+    quadro.addEventListener("load", () => { if (++cargas > 1) quadro.scrollIntoView(); });
     link.href = abrir.href; link.target = "_blank"; link.rel = "noopener"; link.textContent = "Abrir em outra aba";
     fora.append("O formulário não apareceu? ", link);
     abrir.replaceWith(quadro, fora);
