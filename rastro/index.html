@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; media-src 'self'; font-src 'self'; frame-src https://docs.google.com https://accounts.google.com; form-action 'none'; base-uri 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rastro: resolva, descubra, colecione</title>
+<meta name="description" content="Um puzzle de setas para Android. Tire as setas, descubra o animal da fauna brasileira e guarde a carta dele. São 30 animais em três biomas.">
+<meta property="og:title" content="Rastro: resolva, descubra, colecione">
+<meta property="og:description" content="Um puzzle de setas para Android. Tire as setas, descubra o animal da fauna brasileira e guarde a carta dele. São 30 animais em três biomas.">
+<meta property="og:image" content="https://naewen.github.io/img/gravuras/whole_run.webp">
+<link rel="icon" href="/img/rastro-96.png">
+<link rel="stylesheet" href="/css/site.css">
+<link rel="preload" href="/fontes/caveat-brush.woff2" as="font" type="font/woff2" crossorigin>
+<script src="/js/site.js" defer></script>
+</head>
+<body class="rastro">
+<a class="pular" href="#conteudo">Ir para o conteúdo</a>
+<aside class="previa" aria-label="Aviso">Site em teste.</aside>
+<header class="topo">
+<a href="/"><img src="/img/naewen-64.png" alt="" width="64" height="64">Naewen</a>
+<nav aria-label="Páginas"><a href="/rastro/imprensa/">Imprensa</a></nav>
+</header>
+<main id="conteudo">
+<section class="abertura" id="abertura">
+<div class="chamada">
+<img src="/img/rastro.webp" alt="Rastro" width="900" height="300">
+<h1><span class="resolva">Resolva.</span> <span class="descubra">Descubra.</span> <span class="colecione">Colecione.</span></h1>
+<p>Cada tabuleiro é um animal da fauna brasileira feito de setas. Tire todas e ele aparece.</p>
+<a class="botao" href="#aviso">Avise-me quando lançar</a>
+<p class="miudo">Em desenvolvimento para Android, sem data anunciada. Já dá para <a href="https://naewen.itch.io/rastro">jogar a demo no navegador</a>.</p>
+</div>
+<div class="jogando">
+<video class="fichario" id="gameplay" poster="/video/rastro-gameplay.webp" width="792" height="1380" muted loop playsinline preload="none" controls aria-label="Gravação do jogo: as setas saem em cascata, uma onça-pintada aparece e vira carta. Sem som.">
+<source src="/video/rastro-gameplay.mp4" type="video/mp4">
+</video>
+<button class="controle" id="pausar" type="button" hidden>Pausar o vídeo</button>
+</div>
+</section>
+
+<section class="secao par" aria-labelledby="resolva">
+<div>
+<h2 id="resolva">Resolva</h2>
+<p class="abre">Toque numa seta livre e ela sai pelo caminho que aponta. Se outra estiver na frente, ela bate e volta.</p>
+<p>A ordem é o puzzle. Com as cartas certas na ficha, uma seta puxa a outra, e um só toque limpa um pedaço do tabuleiro. Não há relógio.</p>
+</div>
+<img class="tela" src="/img/telas/04_cascata_onca.webp" width="720" height="1582" alt="Tela do jogo: várias setas saindo ao mesmo tempo de um tabuleiro em forma de onça" loading="lazy">
+</section>
+
+<section class="secao" aria-labelledby="descubra">
+<div class="par troca">
+<div>
+<h2 id="descubra">Descubra</h2>
+<p class="abre">Quando a última seta sai, o animal aparece pintado e entra na coleção.</p>
+<p>Cada descoberta traz o nome científico, onde ele vive e a situação de conservação. São 30 animais, dez em cada bioma. Doze deles estão na lista nacional de espécies ameaçadas.</p>
+<p>Toque nos animais aqui embaixo para pôr a tinta.</p>
+</div>
+<img class="tela" src="/img/telas/09_descoberta_harpia.webp" width="720" height="1582" alt="Tela do jogo: a página de descoberta da harpia, com nome científico, habitat e conservação" loading="lazy">
+</div>
+<div class="biomas">
+<article class="bioma">
+<div class="gravura"><img src="/img/gravuras/cerrado_por.webp" width="840" height="735" alt="" loading="lazy"><img src="/img/gravuras/cerrado.webp" width="840" height="735" alt="Lagoa no Cerrado, com um ipê-amarelo florido e chapadas ao fundo" loading="lazy"></div>
+<h3>Cerrado</h3>
+<ul class="bichos">
+<li><button type="button" aria-pressed="true" data-sci="Chrysocyon brachyurus" data-traco="Pernas longas para ver por cima do capim."><img src="/img/fauna/01.webp" width="335" height="300" alt="Lobo-guará" loading="lazy"></button></li>
+<li><button type="button" aria-pressed="false" data-sci="Ramphastos toco" data-traco="O bico enorme é leve e amortece."><img src="/img/fauna/02.webp" width="340" height="224" alt="Tucanuçu" loading="lazy"></button></li>
+<li><button type="button" aria-pressed="false" data-sci="Myrmecophaga tridactyla" data-traco="Língua longa que pega formiga atrás de formiga."><img src="/img/fauna/03.webp" width="340" height="134" alt="Tamanduá-bandeira" loading="lazy"></button></li>
+<li><button type="button" aria-pressed="false" data-sci="Priodontes maximus" data-traco="Cava túneis por baixo."><img src="/img/fauna/04.webp" width="340" height="154" alt="Tatu-canastra" loading="lazy"></button></li>
+<li><button type="button" aria-pressed="false" data-sci="Rhea americana" data-traco="Corre em grupo."><img src="/img/fauna/05.webp" width="276" height="300" alt="Ema" loading="lazy"></button></li>
+<li><button type="button" aria-pressed="false" data-sci="Cariama cristata" data-traco="O canto avisa de longe."><img src="/img/fauna/06.webp" width="305" height="300" alt="Seriema" loading="lazy"></button></li>
+<li><button type="button" aria-pressed="false" data-sci="Ozotoceros bezoarticus" data-traco="Um foge e o bando foge junto."><img src="/img/fauna/07.webp" width="306" height="300" alt="Veado-campeiro" loading="lazy"></button></li>
+<li><button type="button" aria-pressed="false" data-sci="Crotalus durissus" data-traco="Bote curto, no que está perto."><img src="/img/fauna/08.webp" width="340" height="153" alt="Cascavel" loading="lazy"></button></li>
+<li><button type="button" aria-pressed="false" data-sci="Salvator merianae" data-traco="Muda de rumo rápido."><img src="/img/fauna/09.webp" width="340" height="123" alt="Lagarto-teiú" loading="lazy"></button></li>
+<li><button type="button" aria-pressed="false" data-sci="Sarcoramphus papa" data-traco="Limpa o que sobra."><img src="/img/fauna/10.webp" width="294" height="300" alt="Urubu-rei" loading="lazy"></button></li>
+</ul>
+<p class="nota" aria-live="polite"><b>Lobo-guará</b> <i lang="la">Chrysocyon brachyurus</i><br>Pernas longas para ver por cima do capim.</p>
+</article>
+<article class="bioma">
+<div class="gravura"><img src="/img/gravuras/mata_atlantica_por.webp" width="840" height="735" alt="" loading="lazy"><img src="/img/gravuras/mata_atlantica.webp" width="840" height="735" alt="Bromélia vermelha e samambaias diante das serras da Mata Atlântica" loading="lazy"></div>
+<h3>Mata Atlântica</h3>
+<ul class="bichos">
+<li><button type="button" aria-pressed="true" data-sci="Leontopithecus rosalia" data-traco="Vive em grupos familiares."><img src="/img/fauna/11.webp" width="340" height="135" alt="Mico-leão-dourado" loading="lazy"></button></li>
+<li><button type="button" aria-pressed="false" data-sci="Bradypus torquatus" data-traco="Economiza energia."><img src="/img/fauna/12.webp" width="340" height="182" alt="Preguiça-de-coleira" loading="lazy"></button></li>
+<li><button type="button" aria-pressed="false" data-sci="Brachyteles arachnoides" data-traco="Braços mais longos que o corpo."><img src="/img/fauna/13.webp" width="340" height="180" alt="Muriqui-do-sul" loading="lazy"></button></li>
+<li><button type="button" aria-pressed="false" data-sci="Leopardus pardalis" data-traco="Enxerga no escuro."><img src="/img/fauna/14.webp" width="340" height="154" alt="Jaguatirica" loading="lazy"></button></li>
+<li><button type="button" aria-pressed="false" data-sci="Ramphocelus bresilia" data-traco="Cor que chama atenção."><img src="/img/fauna/15.webp" width="340" height="252" alt="Tiê-sangue" loading="lazy"></button></li>
+<li><button type="button" aria-pressed="false" data-sci="Aburria jacutinga" data-traco="Espalha sementes do palmito."><img src="/img/fauna/16.webp" width="285" height="300" alt="Jacutinga" loading="lazy"></button></li>
+<li><button type="button" aria-pressed="false" data-sci="Bothrops jararaca" data-traco="O bote abre caminho."><img src="/img/fauna/17.webp" width="340" height="138" alt="Jararaca" loading="lazy"></button></li>
+<li><button type="button" aria-pressed="false" data-sci="Caiman latirostris" data-traco="A cauda varre a água."><img src="/img/fauna/18.webp" width="340" height="133" alt="Jacaré-do-papo-amarelo" loading="lazy"></button></li>
+<li><button type="button" aria-pressed="false" data-sci="Boana prasina" data-traco="Salta para qualquer lado."><img src="/img/fauna/19.webp" width="338" height="300" alt="Perereca-verde" loading="lazy"></button></li>
+<li><button type="button" aria-pressed="false" data-sci="Vitreorana uranoscopa" data-traco="Pele transparente."><img src="/img/fauna/20.webp" width="340" height="256" alt="Rã-de-vidro" loading="lazy"></button></li>
+</ul>
+<p class="nota" aria-live="polite"><b>Mico-leão-dourado</b> <i lang="la">Leontopithecus rosalia</i><br>Vive em grupos familiares.</p>
+</article>
+<article class="bioma">
+<div class="gravura"><img src="/img/gravuras/amazonia_por.webp" width="840" height="735" alt="" loading="lazy"><img src="/img/gravuras/amazonia.webp" width="840" height="735" alt="Helicônia na beira de um rio da Amazônia" loading="lazy"></div>
+<h3>Amazônia</h3>
+<ul class="bichos">
+<li><button type="button" aria-pressed="true" data-sci="Panthera onca" data-traco="O topo da cadeia."><img src="/img/fauna/21.webp" width="340" height="259" alt="Onça-pintada" loading="lazy"></button></li>
+<li><button type="button" aria-pressed="false" data-sci="Harpia harpyja" data-traco="Ataca a presa maior."><img src="/img/fauna/22.webp" width="249" height="300" alt="Harpia" loading="lazy"></button></li>
+<li><button type="button" aria-pressed="false" data-sci="Ara chloropterus" data-traco="Vive em casal."><img src="/img/fauna/23.webp" width="273" height="300" alt="Arara-vermelha" loading="lazy"></button></li>
+<li><button type="button" aria-pressed="false" data-sci="Cacajao calvus calvus" data-traco="Primata que aprende com o grupo."><img src="/img/fauna/24.webp" width="321" height="300" alt="Uacari-branco" loading="lazy"></button></li>
+<li><button type="button" aria-pressed="false" data-sci="Inia geoffrensis" data-traco="A lenda do boto que se transforma."><img src="/img/fauna/25.webp" width="340" height="202" alt="Boto-cor-de-rosa" loading="lazy"></button></li>
+<li><button type="button" aria-pressed="false" data-sci="Pteronura brasiliensis" data-traco="Caça em bando."><img src="/img/fauna/26.webp" width="340" height="295" alt="Ariranha" loading="lazy"></button></li>
+<li><button type="button" aria-pressed="false" data-sci="Melanosuchus niger" data-traco="O maior jacaré das Américas."><img src="/img/fauna/27.webp" width="340" height="222" alt="Jacaré-açu" loading="lazy"></button></li>
+<li><button type="button" aria-pressed="false" data-sci="Arapaima gigas" data-traco="Sobe para respirar."><img src="/img/fauna/28.webp" width="340" height="126" alt="Pirarucu" loading="lazy"></button></li>
+<li><button type="button" aria-pressed="false" data-sci="Eunectes murinus" data-traco="Constritora."><img src="/img/fauna/29.webp" width="340" height="276" alt="Sucuri-verde" loading="lazy"></button></li>
+<li><button type="button" aria-pressed="false" data-sci="Trichechus inunguis" data-traco="Pasta devagar e sem pressa."><img src="/img/fauna/30.webp" width="340" height="199" alt="Peixe-boi-da-amazônia" loading="lazy"></button></li>
+</ul>
+<p class="nota" aria-live="polite"><b>Onça-pintada</b> <i lang="la">Panthera onca</i><br>O topo da cadeia.</p>
+</article>
+</div>
+</section>
+
+<section class="secao noite" aria-labelledby="colecione">
+<h2 id="colecione">Colecione</h2>
+<p class="abre">Todo animal descoberto vira uma carta. A habilidade vem de um traço dele, e você joga com três de cada vez.</p>
+<ul class="tracos">
+<li><img src="/img/fauna/03.webp" width="340" height="134" alt="" loading="lazy"><div><h3>Tamanduá-bandeira</h3><p>Língua longa que pega formiga atrás de formiga.</p><p>No jogo, a seta sai e leva a mais próxima da mesma cor.</p></div></li>
+<li><img src="/img/fauna/05.webp" width="276" height="300" alt="" loading="lazy"><div><h3>Ema</h3><p>Corre em grupo.</p><p>No jogo, as setas livres que apontam para o mesmo lado correm juntas.</p></div></li>
+<li><img src="/img/fauna/16.webp" width="285" height="300" alt="" loading="lazy"><div><h3>Jacutinga</h3><p>Espalha sementes do palmito.</p><p>No jogo, ela semeia uma seta presa. Quanto mais a semente espera, mais setas ela leva.</p></div></li>
+</ul>
+<div class="maestria">
+<div>
+<h3>De uma cor a cinco</h3>
+<p>A carta começa agindo nas setas de uma cor. A cada fase vencida ela pode ganhar outra. Com as cinco, age no tabuleiro inteiro e chega à maestria, que fica marcada na sua coleção.</p>
+</div>
+<div class="cartas">
+<figure><img src="/img/telas/carta_lobo.webp" width="560" height="1120" alt="Carta do lobo-guará, com moldura de uma cor" loading="lazy"><figcaption>Lobo-guará, nível 1</figcaption></figure>
+<figure><img src="/img/telas/carta_onca.webp" width="560" height="1120" alt="Carta da onça-pintada, com moldura das cinco cores" loading="lazy"><figcaption>Onça-pintada, com as cinco cores</figcaption></figure>
+</div>
+</div>
+</section>
+
+<section class="secao" aria-labelledby="jeito">
+<h2 id="jeito">Do seu jeito, em qualquer lugar</h2>
+<p class="abre">O jogo funciona sem internet e guarda o progresso no aparelho. Não pede cadastro e não tem anúncios.</p>
+<div class="setas">
+<figure><img src="/img/telas/setas_sem.webp" width="560" height="480" alt="Detalhe do tabuleiro com setas de cinco cores lisas" loading="lazy"><figcaption>Setas lisas</figcaption></figure>
+<figure><img src="/img/telas/setas_com.webp" width="560" height="480" alt="O mesmo detalhe com listras, bolas e diagonais dentro das setas" loading="lazy"><figcaption>Com padrões, para quem confunde as cores</figcaption></figure>
+</div>
+<ul class="opcoes">
+<li>Padrões nas setas, ligados ou desligados</li>
+<li>Texto em três tamanhos</li>
+<li>Movimento reduzido</li>
+<li>Vibração, música e efeitos com controles separados</li>
+<li>Português e inglês</li>
+</ul>
+</section>
+
+<section class="secao aviso" id="aviso" aria-labelledby="titulo-aviso">
+<div>
+<h2 id="titulo-aviso">Avise-me quando lançar</h2>
+<p class="abre">Um <span class="junto">e-mail</span>, no lançamento do Rastro. Depois dele, a lista é apagada.</p>
+</div>
+<div class="cadastro">
+<p class="fechado" id="fechado">O cadastro ainda não abriu. Este site está em teste.</p>
+<div id="cadastro" hidden>
+<p>O formulário é do Google e usa cookies dele. Não precisa de conta. Veja a <a href="/privacidade/">política de privacidade do site</a>.</p>
+<a class="botao" id="abrir-formulario" href="https://docs.google.com/forms/d/e/1FAIpQLScucjwy570T_PDKCtc9KzroMprcwF9soGj4bT-OSAIF52sQIw/viewform" target="_blank" rel="noopener">Avise-me quando lançar</a>
+</div>
+</div>
+</section>
+</main>
+<div class="fixo" id="fixo"><a class="botao" href="#aviso">Avise-me quando lançar</a></div>
+<footer class="pe">
+<ul>
+<li><a href="/">Naewen</a></li>
+<li><a href="/rastro/imprensa/">Imprensa</a></li>
+<li><a href="/rastro/privacidade/">Privacidade do jogo</a></li>
+<li><a href="/privacidade/">Privacidade do site</a></li>
+<li><a href="https://naewen.itch.io/rastro">Demo no itch.io</a></li>
+</ul>
+<p>Rastro é um jogo de Naewen.</p>
+</footer>
+</body>
+</html>
