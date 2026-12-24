@@ -56,6 +56,7 @@ i { font-style: italic; }
 .fichario { border-radius: 6.4% / 3.7%; width: min(100%, 25rem); }
 .tela { border-radius: 6.3% / 2.85%; }
 .controle { min-height: 2.75rem; background: none; border: 0; color: var(--tinta); font: 700 1.25rem var(--texto); cursor: pointer; text-decoration: underline; text-underline-offset: .2em; }
+.jogando .miudo { margin: 0; } .jogando .miudo a { color: inherit; font-weight: 700; font-size: 1.1875rem; }
 
 /* --- Seções --------------------------------------------------------------- */
 .secao { padding: var(--respiro) var(--lado); }
@@ -172,7 +173,7 @@ figure { margin: 0; } figcaption { margin-top: .75rem; line-height: 1.35; }
   .abertura { grid-template-columns: 58fr 42fr; min-height: min(100vh, 60rem); }
   .chamada { align-self: center; padding: 5.5rem var(--lado) 3rem; } .chamada > img { width: 19rem; }
   .chamada h1 { font-size: clamp(6rem, 9.6vw, 10rem); }
-  .jogando { align-content: center; padding-block: 2rem 1rem; } .fichario { width: min(100%, calc((min(100vh, 60rem) - 7rem) * .574)); }
+  .jogando { align-content: center; padding-block: 2rem 1rem; } .fichario { width: min(100%, calc((min(100vh, 60rem) - 9.25rem) * .574)); }
   .par { grid-template-columns: 1fr 1fr; align-items: center; gap: 5rem; } .par.troca > :first-child { order: 2; }
   .tracos { grid-template-columns: repeat(3, 1fr); gap: 3rem; } .tracos li { grid-template-columns: 1fr; align-content: start; } .tracos img { width: 10rem; }
   .maestria { grid-template-columns: 1fr 1.25fr; align-items: center; gap: 5rem; }
