@@ -127,6 +127,7 @@ figure { margin: 0; } figcaption { margin-top: .75rem; line-height: 1.35; }
 .pecas { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem clamp(1rem, 3vw, 2.5rem); margin-top: 1.75rem; }
 .pecas a { display: grid; gap: .6rem; align-content: end; height: 100%; }
 .pecas img { width: 100%; max-height: 13rem; object-fit: contain; }
+.pecas .larga { grid-column: 1 / -1; } .pecas .larga img { width: auto; max-width: 100%; height: auto; max-height: none; }
 .telas { display: grid; grid-auto-flow: column; grid-auto-columns: min(58vw, 14rem); gap: 1.25rem; overflow-x: auto; padding: 1.75rem 0 1rem; scroll-snap-type: x proximity; }
 .telas a { display: grid; gap: .6rem; align-content: start; scroll-snap-align: start; }
 
