@@ -190,4 +190,4 @@ figure { margin: 0; } figcaption { margin-top: .75rem; line-height: 1.35; }
 .imprensa .idiomas-lugar { padding-block: 1rem 0; } .imprensa .idiomas-lugar .idiomas { margin: 0; } .imprensa .contato { margin-top: 3rem; }
 .junto { white-space: nowrap; }
 .textos > h2 { margin-bottom: 1.5rem; }
-@media (max-width: 22rem) { .quadro { height: 56rem; } }
+@media (max-width: 22rem) { .quadro { height: 58rem; } }
