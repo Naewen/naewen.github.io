@@ -153,11 +153,7 @@ figure { margin: 0; } figcaption { margin-top: .75rem; line-height: 1.35; }
 .vitrine .logo { width: min(17rem, 70vw); margin: 0 0 1rem -.4rem; }
 .vitrine .acoes { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.75rem; margin-top: 1.5rem; }
 .vitrine .acoes a:not(.botao) { padding: .6rem 0; }
-.jogos { padding: clamp(2.5rem, 7vw, 5rem) var(--lado); }
-.jogos h2 { font: 800 1.75rem var(--texto); margin-bottom: 1rem; }
-.jogos li { display: grid; grid-template-columns: 3.5rem 1fr; gap: 1.25rem; align-items: center; padding: 1rem 0; border-top: 1px solid #8a5a58; }
-.jogos li > img { width: 3.5rem; } .jogos .vago { width: 3.5rem; height: 3.5rem; border: 2px dashed #a9746d; border-radius: 50%; }
-.naewen .pe { background: none; color: inherit; border-top: 1px solid #8a5a58; }
+.naewen .pe { background: none; color: inherit; }
 
 /* --- Só na prévia: some quando a página é montada para publicar ------------------ */
 .previa { max-width: none; padding: .5rem var(--lado); background: var(--tinta); color: var(--papel); font-size: 1rem; }
