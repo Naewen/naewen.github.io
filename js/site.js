@@ -64,6 +64,24 @@ if (cadastro && abrir) {
   if (location.hash === "#aviso") mostra();
 }
 
+// Demo: no computador, o quadro oficial do itch.io abre no lugar do vídeo, e só com o clique.
+// No celular e sem JavaScript, o botão leva à página do jogo no itch.io, onde o progresso dura mais.
+const jogar = $("#jogar-demo"), mesa = matchMedia("(min-width: 60rem) and (hover: hover) and (pointer: fine)");
+if (jogar) {
+  const demo = $("#demo"), fechar = $("#fechar-demo"), coluna = demo.parentElement;
+  jogar.addEventListener("click", (e) => {
+    if (!mesa.matches || e.ctrlKey || e.metaKey || e.shiftKey) return;
+    e.preventDefault();
+    let jogo = demo.querySelector("iframe");
+    if (!jogo) {
+      jogo = document.createElement("iframe"); jogo.title = "Demo do Rastro, no itch.io"; jogo.allow = "fullscreen"; jogo.src = jogar.dataset.demo;
+      demo.prepend(jogo); demo.hidden = false; coluna.classList.add("com-demo");
+    }
+    fechar.focus({ preventScroll: true }); jogo.scrollIntoView();   // o jogo prende o Tab: quem usa teclado começa fora dele
+  });
+  fechar.addEventListener("click", () => { demo.querySelector("iframe")?.remove(); demo.hidden = true; coluna.classList.remove("com-demo"); jogar.focus(); });
+}
+
 // Imprensa: um idioma por vez. Sem JavaScript, os dois aparecem.
 const idiomas = $(".idiomas");
 if (idiomas) {

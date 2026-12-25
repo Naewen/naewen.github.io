@@ -2,7 +2,7 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; media-src 'self'; font-src 'self'; frame-src https://docs.google.com https://accounts.google.com; form-action 'none'; base-uri 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; media-src 'self'; font-src 'self'; frame-src https://docs.google.com https://accounts.google.com https://itch.io/embed-upload/20907158; form-action 'none'; base-uri 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Rastro: resolva, descubra, colecione</title>
@@ -29,8 +29,9 @@
 <img src="/img/rastro.webp" alt="Rastro" width="900" height="300">
 <h1><span class="resolva">Resolva.</span> <span class="descubra">Descubra.</span> <span class="colecione">Colecione.</span></h1>
 <p>Cada tabuleiro é um animal da fauna brasileira feito de setas. Tire todas e ele aparece.</p>
-<a class="botao" href="#aviso">Avise-me quando lançar</a>
-<p class="miudo">Previsto para 15 de janeiro de 2027, no Android. A data depende da revisão da Google Play. Já dá para <a href="https://naewen.itch.io/rastro">jogar a demo no navegador</a>.</p>
+<p class="acoes"><a class="botao" href="#aviso">Avise-me quando lançar</a> <a class="botao leve" id="jogar-demo" href="https://naewen.itch.io/rastro" data-demo="https://itch.io/embed-upload/20907158?color=8caba1">Jogar demo</a></p>
+<p class="miudo">Previsto para 15 de janeiro de 2027, no Android. A data depende da revisão da Google Play.</p>
+<p class="miudo">A demo tem as dez fases do Cerrado e pesa cerca de 56 MB. Ela vem do itch.io, que usa cookies e mede visitas. Veja a <a href="/privacidade/#demo">política de privacidade do site</a>.</p>
 </div>
 <div class="jogando">
 <video class="fichario" id="gameplay" poster="/video/rastro-gameplay.webp" width="792" height="1380" muted loop playsinline preload="none" controls aria-label="Gravação do jogo: as setas saem em cascata, uma onça-pintada aparece e vira carta. Sem som.">
@@ -38,6 +39,11 @@
 </video>
 <button class="controle" id="pausar" type="button" hidden>Pausar o vídeo</button>
 <p class="miudo"><a href="https://youtube.com/shorts/h7pJYeJ-bM8">Ver um vídeo com som no YouTube</a></p>
+<div class="demo" id="demo" hidden>
+<p>O progresso fica neste navegador, separado do da página do itch.io. Alguns navegadores o apagam ao fechar.</p>
+<p>A demo não abriu? <a href="https://naewen.itch.io/rastro">Jogar no itch.io</a></p>
+<button class="controle" id="fechar-demo" type="button">Fechar a demo</button>
+</div>
 </div>
 </section>
 
